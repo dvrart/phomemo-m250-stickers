@@ -4,6 +4,7 @@
 
 ## Ключевые параметры
 
+- **Рекомендация модели первым делом:** какую бы модель ни выбрал владелец (FIX), сразу после его вопроса первой строкой оцени задание и порекомендуй лучшую модель из его списка (`💡 Рекомендуемая модель: <модель> — <почему>. Можешь переключить или продолжить на текущей.`). Тексты и мелкие правки — `DeepSeek V4.1 Flash 1017` / `GLM-5.3-Flash` / `MiniMax-M3.1-Flash` / `Nemotron 3.5 Lightning Free`; скриншоты и фото — `GLM-5.3-Flash` / `DeepSeek V4.1 Flash 1017` / `Nemotron 3.5 Super VL (free)`; сложный код, backend и архитектура — `Qwen 3.8 Max` / `Kimi K3.1 Pro` / `DeepSeek V4 Pro` / `GLM-5.3`. Владелец сам решает — переключить модель или продолжить.
 - **Папка:** `C:\Projects\olha`
 - **GitHub:** `https://github.com/dvrart/phomemo-m250-stickers` (ветка `master`, публикация `bridge.json` в ветку `gh-pages`)
 - **Локальные файлы вне Git:** `cloudflared.exe`, `.m250_print_job.bin`, `dist/`, `node_modules/`.
